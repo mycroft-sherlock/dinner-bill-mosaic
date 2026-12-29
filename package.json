@@ -1,0 +1,14 @@
+{
+  "name": "dinner-bill-mosaic",
+  "version": "0.4.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test core.test.js",
+    "check": "node --check backup.js && node --check core.js && node --check dashboard.js && node --check ocr.js && node --check worker.js",
+    "test:browser": "node browser-smoke.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
